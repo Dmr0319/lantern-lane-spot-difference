@@ -175,3 +175,9 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Lantern Lane entry note: the game in game/index.html is a single-file canvas
+// spot-the-difference game — two lantern-lit streets, seven hidden differences,
+// a ninety-second clock, hints and score. This entrypoint hands that game and
+// the four screenshots in screenshots/ in as the dossier, exactly as the kit's
+// starter does; nothing here reaches the network.
